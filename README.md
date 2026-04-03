@@ -1,2 +1,1 @@
-# credito_est_v1
-Crédito Estruturado Ademicon
+# Simulador de Crédito Estruturado via Consórcio
